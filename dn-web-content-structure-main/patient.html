@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patient Data Form</title>
+  </head>
+  <body>
+    <h1>Patient Data Form</h1>
+    <form>
+      <label for="fname">First Name:</label><br />
+      <input type="text" id="fname" name="fname" /><br /><br />
+
+      <label for="lname">Last Name:</label><br />
+      <input type="text" id="lname" name="lname" /><br /><br />
+
+      <label for="age">Age:</label><br />
+      <input type="number" id="age" name="age" /><br /><br />
+
+      <label>Gender:</label><br />
+      <input type="radio" id="male" name="gender" value="male" />
+      <label for="male">Male</label><br />
+      <input type="radio" id="female" name="gender" value="female" />
+      <label for="female">Female</label><br /><br />
+
+      <label for="height">Height (cm):</label><br />
+      <input type="number" id="height" name="height" /><br /><br />
+
+      <label for="weight">Weight (kg):</label><br />
+      <input type="number" id="weight" name="weight" /><br /><br />
+
+      <label for="dob">Date of birth</label><br />
+      <input type="date" name="dob" id="dob" /><br /><br />
+
+      <label for="pob">Place of birth</label><br />
+      <input type="text" name="pob" id="pob" /><br /><br />
+
+      <span>Illnesses</span>
+      <label for="ill-alt-girls">Alt Girls</label>
+      <input
+        type="checkbox"
+        name="ill-alt-girls"
+        id="ill-alt-girls"
+      />&nbsp;&nbsp;
+
+      <label for="ill-pneumonia">Pneumonia</label>
+      <input
+        type="checkbox"
+        name="ill-pneumonia"
+        id="ill-pneumonia"
+      />&nbsp;&nbsp;
+
+      <label for="ill-asthma">Asthma</label>
+      <input type="checkbox" name="ill-asthma" id="ill-asthma" />&nbsp;&nbsp;
+
+      <label for="ill-cancer">Cancer</label>
+      <input type="checkbox" name="ill-cancer" id="ill-cancer" /><br /><br />
+
+      <label for="notes">Additional notes</label><br />
+      <textarea name="notes" id="notes"></textarea>
+
+      <button type="button">Ok</button>
+      <button type="button">Cancel</button>
+    </form>
+  </body>
+</html>
